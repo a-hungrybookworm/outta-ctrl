@@ -1,3 +1,4 @@
+
 # Outta-Ctrl
 
 A custom 64-key tactile mechanical keyboard designed from scratch - including a custom PCB, case, firmware, and even keycaps. 
@@ -70,8 +71,8 @@ __Routed PCB__:
 <img width="1354" height="545" alt="Plate" src="https://github.com/user-attachments/assets/b8aab294-1011-464b-ab19-800f72fbe7cd" />
 
  __Base__:
-
-<img width="1475" height="617" alt="Base" src="https://github.com/user-attachments/assets/868f2eb9-90bd-4c9d-a6be-6ae7c7365ebe" />
+ 
+<img width="1450" height="650.5" alt="case" src="https://github.com/user-attachments/assets/69fceaee-b74b-4ead-9659-bacdc523283c" />
 
 __Assembly__:
 
