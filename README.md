@@ -72,7 +72,7 @@ __Routed PCB__:
 
  __Base__:
  
-<img width="1450" height="650.5" alt="case" src="https://github.com/user-attachments/assets/69fceaee-b74b-4ead-9659-bacdc523283c" />
+<img width="1450" height="630" alt="case" src="https://github.com/user-attachments/assets/69fceaee-b74b-4ead-9659-bacdc523283c" />
 
 __Assembly__:
 
